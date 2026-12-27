@@ -1,7 +1,6 @@
 export default function LoginPage(props) {
 
     function Login(event){
-         event.preventDefault()
           event.preventDefault()
        
         let Student={
